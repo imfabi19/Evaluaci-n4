@@ -23,4 +23,8 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('login', views.login),
     path ('logout', views.logout),
+    path('asignatura/crear', views.crear_asignatura),
+    path('asignaturas', views.listar_asignaturas),
+    path('asignatura/modificar/<int:id>', views.modificar_asignatura),
+    path('asignatura/eliminar/<int:id>', views.eliminar_asignatura),
 ]
